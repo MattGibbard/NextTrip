@@ -153,3 +153,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-11-27 | abu-dhabi-or-dubai-in-winter | i | abu-dhabi |  |
 | 2026-11-28 | which-side-of-the-plane-to-sit-on-flying-to-hurghada | c | hurghada |  |
 | 2026-11-28 | zermatt-or-chamonix-for-skiing | i | zermatt |  |
+| 2026-11-29 | winter-sun-from-liverpool-in-february | k | marrakech |  |
+| 2026-11-29 | madeira-or-malta-in-winter | i | madeira |  |

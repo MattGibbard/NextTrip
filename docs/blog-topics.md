@@ -155,3 +155,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-11-28 | zermatt-or-chamonix-for-skiing | i | zermatt |  |
 | 2026-11-29 | winter-sun-from-liverpool-in-february | k | marrakech |  |
 | 2026-11-29 | madeira-or-malta-in-winter | i | madeira |  |
+| 2026-11-30 | winter-sun-from-luton-in-january | k | lanzarote |  |
+| 2026-11-30 | lisbon-or-madrid-in-winter | i | lisbon |  |

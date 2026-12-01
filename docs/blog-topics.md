@@ -157,3 +157,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-11-29 | madeira-or-malta-in-winter | i | madeira |  |
 | 2026-11-30 | winter-sun-from-luton-in-january | k | lanzarote |  |
 | 2026-11-30 | lisbon-or-madrid-in-winter | i | lisbon |  |
+| 2026-12-01 | which-side-of-the-plane-to-sit-on-flying-to-paphos | c | paphos |  |
+| 2026-12-01 | andorra-or-bansko-for-skiing | i | bansko |  |

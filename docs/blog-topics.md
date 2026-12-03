@@ -161,3 +161,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-12-01 | andorra-or-bansko-for-skiing | i | bansko |  |
 | 2026-12-02 | winter-sun-from-belfast-in-january | k | gran-canaria |  |
 | 2026-12-02 | cape-verde-or-tenerife-in-winter | i | cape-verde |  |
+| 2026-12-03 | how-early-should-you-arrive-at-belfast-city-airport | d | plane-stairs-732203_1280.webp |  |
+| 2026-12-03 | marrakech-or-agadir-in-winter | i | agadir |  |

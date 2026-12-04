@@ -163,3 +163,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-12-02 | cape-verde-or-tenerife-in-winter | i | cape-verde |  |
 | 2026-12-03 | how-early-should-you-arrive-at-belfast-city-airport | d | plane-stairs-732203_1280.webp |  |
 | 2026-12-03 | marrakech-or-agadir-in-winter | i | agadir |  |
+| 2026-12-04 | which-side-of-the-plane-to-sit-on-flying-to-larnaca | c | ayia-napa |  |
+| 2026-12-04 | paphos-or-limassol-in-winter | i | limassol |  |

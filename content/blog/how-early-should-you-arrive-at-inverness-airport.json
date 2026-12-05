@@ -1,0 +1,65 @@
+{
+  "published": true,
+  "title": "How early should you arrive at Inverness Airport?",
+  "date": "2026-12-05",
+  "author": "Brogan",
+  "tags": [
+    "airports",
+    "flights",
+    "travel-tips"
+  ],
+  "airport": "INV",
+  "cover_image": "/images/blog/inverness-bridge-1607823_1280.webp",
+  "cover_image_alt": "A road bridge over the River Ness in Inverness, with Victorian stone buildings along the riverbank under a blue sky",
+  "intro": "Inverness is a small, single-terminal airport, so you don't need to arrive as early as at a big hub, but security can still queue when several flights leave at once. Here's how to work out your timing, plus drop-off, the train and the bus.",
+  "seo_title": "How early to get to Inverness Airport? About 1½ to 2 hrs",
+  "seo_description": "About 1½ hours with hand luggage, 2 with a bag or flying abroad. Security, busy times, the free 10-minute drop-off, the airport train and the bus.",
+  "sections": [
+    {
+      "heading": "The short answer",
+      "text": "- **Hand luggage, UK flight:** about 1½ hours\n- **Bags or abroad:** about 2 hours\n- **First flights of the day:** add 15 mins\n- **Your airline's deadline:** it's the one that counts\n\nThis is the timing most airlines and travel guides suggest for a small airport like Inverness, checked in December 2026. The airport doesn't set one arrival time for everyone, so follow your airline's check-in and bag drop deadlines, which are on your booking. Procedures change, so check the airport's and the airline's current advice before you travel."
+    },
+    {
+      "heading": "Why a small airport still needs a buffer",
+      "text": "Inverness Airport, at Dalcross about eight miles east of the city, has one terminal and one security point. On a quiet afternoon you can be airside in minutes.\n\nThe catch is that many flights leave in waves, especially first thing in the morning, when business flights to London and other UK cities go out close together. With only one security point, a queue builds quickly, and there are fewer staff on the desks than at a big airport.\n\n| Trip | Flight | Arrive |\n| --- | --- | --- |\n| London, hand luggage only | Midday, midweek | **About 1½ hours** before |\n| Business trip, hand luggage only | First flight of the morning | **About 1¾ hours** before |\n| Weekend away, bag to drop | Friday evening | **About 2 hours** before |\n| Amsterdam or further, bag to drop | Any time | **About 2 hours** before |\n\nOn international flights, such as KLM to Amsterdam, there's a passport check as well, so allow the full two hours."
+    },
+    {
+      "heading": "Bag drop and the gate",
+      "text": "If you're checking a bag, plan around the bag drop deadline, not the departure time. It varies by airline and route, so look it up in your booking before you leave home.\n\n- **Bag drop:** usually closes 30 to 60 minutes before departure, depending on the airline.\n- **The gate:** often closes 20 to 30 minutes before departure.\n- **Hand luggage only:** check in online and go straight to security.\n\nTip: in winter, flights to and from the Highlands are sometimes delayed by fog, snow or high winds. Sign up for your airline's text or app alerts so you hear about changes before you set off."
+    },
+    {
+      "heading": "Getting there and dropping off",
+      "text": "- **By train:** Inverness Airport station, on the line between Inverness and Aberdeen, is about 12 minutes from the city by train. It's unstaffed and about a 15-minute walk from the terminal, but buses link the station and the airport.\n- **By bus:** Stagecoach's Jet bus runs between the city centre and the airport, up to every 30 minutes. Check the timetable for early and late flights.\n- **Drop-off:** the drop-off and pick-up area is free for the first ten minutes, with normal parking charges after that.\n- **By car:** the airport is just off the A96, about 15 to 20 minutes from the city.\n\nWatch out: the A96 and Highland roads can be slow in snow or ice on winter mornings. If you're driving from further away, such as Skye, the north coast or Speyside, allow plenty of extra time."
+    },
+    {
+      "heading": "Five ways to make the airport easier",
+      "text": "- **Check in online** as soon as it opens.\n- **Travel with hand luggage only** if you can.\n- **Pack liquids to 100ml** unless the airport says otherwise.\n- **Work back from your bag drop deadline**, not the departure time.\n- **Check for weather delays** before leaving home in winter."
+    },
+    {
+      "heading": "Where could you go from Inverness?",
+      "text": "Inverness's flights are mostly to UK cities, but two routes open up much more. KLM's flights to [Amsterdam](/destinations/amsterdam) connect to hundreds of destinations, and Aer Lingus Regional's [Dublin](/destinations/dublin) route, new in 2026, is good for a weekend in the city. British Airways and easyJet fly to London, where you can connect to almost anywhere.\n\nFor a winter break, see our ideas for [where to go in January](/destinations/where-to-go-in-january) and our [city breaks](/destinations/city-breaks) page. If your family can't agree, read our guide to [deciding where to go on holiday](/how-to-decide-where-to-go-on-holiday), or put everyone's picks into a draw."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How early should I get to Inverness Airport?",
+      "answer": "About an hour and a half before a UK flight with hand luggage only, and about two hours if you have a bag to drop or you're flying abroad. Always follow your airline's deadlines."
+    },
+    {
+      "question": "Is there a train to Inverness Airport?",
+      "answer": "Yes. Inverness Airport station is about 12 minutes from the city by train. It's about a 15-minute walk from the terminal, and buses link the two."
+    },
+    {
+      "question": "Is drop-off free at Inverness Airport?",
+      "answer": "The drop-off and pick-up area is free for the first ten minutes. After that, normal parking charges apply."
+    },
+    {
+      "question": "Do flights from Inverness get delayed in winter?",
+      "answer": "Sometimes, by fog, snow or high winds, as at other Highland airports. Sign up for your airline's alerts and check your flight before you leave home."
+    },
+    {
+      "question": "Can you fly abroad from Inverness?",
+      "answer": "Yes. KLM flies to Amsterdam and Aer Lingus Regional to Dublin, and both connect to many more destinations. Check the airport's website for the current routes."
+    }
+  ]
+}

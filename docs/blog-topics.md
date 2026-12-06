@@ -167,3 +167,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-12-04 | paphos-or-limassol-in-winter | i | limassol |  |
 | 2026-12-05 | how-early-should-you-arrive-at-inverness-airport | d | inverness-bridge-1607823_1280.webp |  |
 | 2026-12-05 | tromso-or-lofoten-in-winter | i | lofoten |  |
+| 2026-12-06 | winter-sun-from-dublin-in-february | k | fuerteventura |  |
+| 2026-12-06 | valencia-or-malaga-in-winter | i | valencia |  |

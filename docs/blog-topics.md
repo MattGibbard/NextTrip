@@ -169,3 +169,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-12-05 | tromso-or-lofoten-in-winter | i | lofoten |  |
 | 2026-12-06 | winter-sun-from-dublin-in-february | k | fuerteventura |  |
 | 2026-12-06 | valencia-or-malaga-in-winter | i | valencia |  |
+| 2026-12-07 | which-side-of-the-plane-to-sit-on-flying-to-innsbruck | c | innsbruck |  |
+| 2026-12-07 | st-anton-or-zell-am-see-for-skiing | i | zell-am-see |  |

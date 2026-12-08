@@ -171,3 +171,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-12-06 | valencia-or-malaga-in-winter | i | valencia |  |
 | 2026-12-07 | which-side-of-the-plane-to-sit-on-flying-to-innsbruck | c | innsbruck |  |
 | 2026-12-07 | st-anton-or-zell-am-see-for-skiing | i | zell-am-see |  |
+| 2026-12-08 | winter-sun-from-cork-in-january | k | tenerife |  |
+| 2026-12-08 | val-thorens-or-livigno-for-skiing | i | livigno |  |

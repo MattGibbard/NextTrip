@@ -173,3 +173,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-12-07 | st-anton-or-zell-am-see-for-skiing | i | zell-am-see |  |
 | 2026-12-08 | winter-sun-from-cork-in-january | k | tenerife |  |
 | 2026-12-08 | val-thorens-or-livigno-for-skiing | i | livigno |  |
+| 2026-12-09 | where-can-you-fly-direct-from-inverness-airport | j | amsterdam |  |
+| 2026-12-09 | kiruna-or-tromso-for-the-northern-lights | i | kiruna |  |

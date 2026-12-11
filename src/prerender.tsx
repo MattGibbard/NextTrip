@@ -23,6 +23,7 @@ import { POSTS, listing, listingMeta, listingPath, listings, postMeta, readPost,
 import { feedXml } from "./feed";
 import { INFO, infoJsonLd, infoSource } from "./infoPages";
 import { SiteBanner } from "./components/SiteBanner";
+import { hiddenFromSearch } from "../shared/hiddenFromSearch";
 import { INFO_PAGES, PAGES, headTags as fixedTags, metaTags } from "../shared/seo";
 import type { FixedPage, InfoPage as Info, PublicPage } from "../shared/seo";
 
@@ -44,7 +45,7 @@ export function pages(): { page: PublicPage; file: string; path: string; index: 
     ...(Object.keys(INFO_PAGES) as Info[]).map((page) => ({ page, file: `${INFO_PAGES[page].path.slice(1)}.html`, source: infoSource(page) })),
     { page: "notfound", file: "404.html" },
   ];
-  return [
+  const all: { page: PublicPage; file: string; path: string; index: boolean; source?: string }[] = [
     ...fixed.map((f) => ({ ...f, path: PAGES[f.page].path, index: PAGES[f.page].index })),
     ...DESTINATIONS.map((d) => ({ page: `destination:${d.slug}` as const, file: `destinations/${d.slug}.html`, path: `/destinations/${d.slug}`, index: true, source: `content/destinations/${d.slug}.json` })),
     // Hubs share the guides' addresses, and their page names.
@@ -59,6 +60,8 @@ export function pages(): { page: PublicPage; file: string; path: string; index: 
       return { page: l.id as PublicPage, file: `${path.slice(1)}.html`, path, index: listingMeta(l).index, source: "content/blog" };
     }),
   ];
+  // Pages on the "Hidden from search" list stay out of the sitemap.
+  return all.map((p) => (p.index && hiddenFromSearch(p.path) ? { ...p, index: false } : p));
 }
 
 // Every guide in full. The browser loads them one at a time (loadDestination); this file never reaches it.

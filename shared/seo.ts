@@ -1,6 +1,7 @@
 // What search engines and link previews see for each public page. scripts/prerender.mjs writes
 // these into the built HTML, and the Worker serves the private pages with noindex.
 import { escapeHtml } from "./html";
+import { hiddenFromSearch } from "./hiddenFromSearch";
 
 export const SITE = "https://somewhere.party";
 
@@ -232,9 +233,11 @@ export function metaTags(m: Meta): string {
     `<title>${escapeHtml(m.title)}</title>`,
     `<meta name="description" content="${escapeHtml(m.description)}" />`,
   ];
-  if (!m.index) {
+  // A page on the "Hidden from search" list keeps its share tags, so links to it still look right.
+  const hidden = m.index && hiddenFromSearch(m.path);
+  if (!m.index || hidden) {
     tags.push(`<meta name="robots" content="noindex" />`);
-    if (!m.preview) return tags.join("\n    ");
+    if (!m.preview && !hidden) return tags.join("\n    ");
   } else {
     tags.push(`<link rel="canonical" href="${url}" />`);
   }

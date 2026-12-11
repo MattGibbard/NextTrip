@@ -177,3 +177,5 @@ Theme letters are the themes in [blog-writing.md](blog-writing.md#themes). Cover
 | 2026-12-09 | kiruna-or-tromso-for-the-northern-lights | i | kiruna |  |
 | 2026-12-10 | winter-sun-from-cardiff-in-february | k | lanzarote |  |
 | 2026-12-10 | seville-or-lisbon-in-winter | i | seville |  |
+| 2026-12-11 | which-side-of-the-plane-to-sit-on-flying-to-lisbon | c | lisbon |  |
+| 2026-12-11 | budapest-or-prague-in-winter | i | budapest |  |

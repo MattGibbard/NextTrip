@@ -423,8 +423,8 @@ export function listingTitle(l: Pick<Listing, "tag" | "page">): string {
 
 /**
  * Title, description and search-result data for a page of posts. Every page has its own address, so
- * search engines can follow the Older links to every post. A tag with only a couple of posts stays
- * out of search results until it fills up.
+ * search engines can follow the Older links to every post. Only the first page of the blog and of each tag
+ * goes in search results, and a tag with only a couple of posts stays out until it fills up.
  */
 export function listingMeta(l: Listing): Meta {
   const path = listingPath(l.tag, l.page);
@@ -438,6 +438,9 @@ export function listingMeta(l: Listing): Meta {
   if (!l.tag) {
     return {
       ...PAGES.blog,
+      // Later pages are only lists of links to posts, so they stay out of search results; search engines still
+      // follow their links, and every post is in the sitemap.
+      index: l.page === 1,
       path,
       title: listingTitle(l),
       description: PAGES.blog.description + pageNote,
@@ -462,7 +465,7 @@ export function listingMeta(l: Listing): Meta {
     path,
     title: listingTitle(l),
     description: `Articles about ${tagInSentence(l.tag)} from the somewhere🎉 blog: ideas and advice for choosing where to go on holiday and planning the trip.${pageNote}`,
-    index: l.total >= TAG_INDEX_MIN,
+    index: l.page === 1 && l.total >= TAG_INDEX_MIN,
     jsonLd: [
       {
         "@context": "https://schema.org",

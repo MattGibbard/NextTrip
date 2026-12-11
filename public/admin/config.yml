@@ -824,7 +824,7 @@ collections:
 
   - name: site
     label: Site
-    description: The home page's words, the announcement banner across the top of every page, the creators page and the creators featured on the home page, the welcome steps new people see when they first sign in, and redirects from old addresses.
+    description: The home page's words, the announcement banner across the top of every page, the creators page and the creators featured on the home page, the welcome steps new people see when they first sign in, pages hidden from search, and redirects from old addresses.
     format: json
     editor:
       preview: false
@@ -1094,6 +1094,19 @@ collections:
               - { label: Invite text, name: invite_text, widget: text, required: false }
               - { label: Share button, name: share_button, widget: string, required: false }
               - { label: Go to ideas button, name: ideas_button, widget: string, required: false }
+
+      - name: hidden_from_search
+        label: Hidden from search
+        file: content/site/hidden-from-search.json
+        description: Pages kept out of Google while they're improved. They stay on the site for visitors and keep their links, but tell search engines not to list them, and leave the sitemap. Take a page off the list once it's been rewritten to put it back in search.
+        fields:
+          - label: Pages
+            name: paths
+            widget: list
+            required: false
+            summary: "{{path}}"
+            fields:
+              - { label: Address, name: path, widget: string, hint: "The part after somewhere.party, e.g. /destinations/riga or /blog/some-post." }
 
       - name: redirects
         label: Redirects

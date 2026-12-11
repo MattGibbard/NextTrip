@@ -182,7 +182,7 @@ describe("pages of posts", () => {
     for (const l of blog) {
       expect(l.posts.length).toBeLessThanOrEqual(PAGE_SIZE);
       expect(publicPage(listingPath(null, l.page))).toBe(l.id);
-      expect(listingMeta(l).index).toBe(true);
+      expect(listingMeta(l).index).toBe(l.page === 1);
     }
   });
 
